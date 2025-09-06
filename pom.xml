@@ -1,21 +1,45 @@
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
-  <modelVersion>4.0.0</modelVersion>
-  <groupId>SE</groupId>
-  <artifactId>HospitalMgmtSystem</artifactId>
-  <packaging>jar</packaging>
-  <version>0.0.1-SNAPSHOT</version>
-  <name>HospitalMgmtSystem Maven Webapp</name>
-  <url>http://maven.java.org12</url>
-  <dependencies>
-    <dependency>
-      <groupId>junit</groupId>
-      <artifactId>junit</artifactId>
-      <version>4.6.0</version>
-      <scope>TEDT</scope>
-    </dependency>
-  </dependencies>
-  <build>
-    <finalName>hospitalmgmtsystem</finalName>
-  </build>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+                             
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>SE</groupId>
+    <artifactId>HospitalMgmtSystem</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>jar</packaging> <!-- Fixed spelling -->
+
+    <name>HospitalMgmtSystem Maven App</name>
+    <url>http://maven.apache.org</url> <!-- Fixed URL -->
+
+    <dependencies>
+        <!-- Fixed dependency: correct groupId, version, and scope -->
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.6</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+    <groupId>javax.servlet</groupId>
+    <artifactId>javax.servlet-api</artifactId>
+    <version>4.0.0-b01</version>
+    <scope>provided</scope>
+</dependency>
+
+        <!-- Added servlet-api dependency (Question 3) -->
+        <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>servlet-api</artifactId>
+            <version>2.5</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>HospitalMgmtSystem</finalName> <!-- Should not be a URL -->
+    </build>
+
 </project>
+
